@@ -1,0 +1,16 @@
+{
+  "name": "chronochart-agent",
+  "version": "1.0.0",
+  "description": "ChronoChart Agent is a minimal email-loop AI agent that takes a messy clinical note and replies with:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@inkbox/sdk": "^0.2.10"
+  }
+}
